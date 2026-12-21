@@ -1,0 +1,144 @@
+# -*- coding: utf-8 -*-
+from typing import Any, List
+
+from base_plugin import BasePlugin
+from ui.settings import Divider, Header, Input, Selector, Switch, Text
+
+__id__ = "exterafx"
+__name__ = "ExteraFX"
+__description__ = "Настройки визуальных эффектов, анимаций, звуков и музыки"
+__author__ = "sdobaks48-cloud"
+__version__ = "0.1.0"
+__icon__ = "exteraPlugins/1"
+__app_version__ = ">=12.5.1"
+__sdk_version__ = ">=1.4.4.3"
+__category__ = ["appearance", "media"]
+
+
+class ExteraFXPlugin(BasePlugin):
+    def on_plugin_load(self):
+        self.logger.info("ExteraFX 0.1.0 loaded")
+
+    def create_settings(self) -> List[Any]:
+        return [
+            Header(text="ExteraFX"),
+            Text(
+                text="Ранняя версия",
+                subtext="Это первая сборка панели настроек. Переключатели пока сохраняют параметры, "
+                        "но не применяют системные эффекты.",
+                icon="msg_info",
+            ),
+
+            Divider(text="Shader Studio"),
+            Switch(
+                key="shader_enabled",
+                text="Включить эффекты",
+                default=False,
+                subtext="Рендер шейдеров будет добавлен после проверки совместимости.",
+                icon="msg_gallery",
+            ),
+            Selector(
+                key="shader_preset",
+                text="Пресет",
+                default=0,
+                items=["Нет", "Мягкое свечение", "Холодный тон", "Тёплый тон", "Стекло"],
+                icon="msg_palette",
+            ),
+            Selector(
+                key="shader_intensity",
+                text="Интенсивность",
+                default=2,
+                items=["Очень низкая", "Низкая", "Средняя", "Высокая", "Максимальная"],
+                icon="msg_settings",
+            ),
+
+            Divider(text="Animation Studio"),
+            Switch(
+                key="animations_enabled",
+                text="Пользовательские анимации",
+                default=False,
+                subtext="Системные переходы пока не перехватываются.",
+                icon="msg_animated",
+            ),
+            Selector(
+                key="animation_style",
+                text="Стиль",
+                default=0,
+                items=["Стандарт", "Плавная", "Упругая", "Быстрая", "Затухающая"],
+                icon="msg_list",
+            ),
+            Selector(
+                key="animation_speed",
+                text="Скорость",
+                default=2,
+                items=["0.5×", "0.75×", "1×", "1.25×", "1.5×", "2×"],
+                icon="msg_speed",
+            ),
+
+            Divider(text="Sound Studio"),
+            Switch(
+                key="click_sounds_enabled",
+                text="Звуки нажатий",
+                default=False,
+                subtext="Воспроизведение звуков будет подключено в следующей сборке.",
+                icon="msg_sound",
+            ),
+            Selector(
+                key="click_sound_pack",
+                text="Набор звуков",
+                default=0,
+                items=["Стандартный", "Мягкие клики", "Цифровые", "Минималистичные", "Свой звук"],
+                icon="msg_list",
+            ),
+            Input(
+                key="custom_click_sound",
+                text="Ссылка на свой звук",
+                default="",
+                subtext="На следующем этапе добавим проверку и поддержку аудиофайлов.",
+                icon="msg_link",
+            ),
+            Switch(
+                key="send_sound_enabled",
+                text="Звук отправки сообщения",
+                default=False,
+                icon="msg_send",
+            ),
+            Switch(
+                key="menu_sound_enabled",
+                text="Звук открытия меню",
+                default=False,
+                icon="msg_menu",
+            ),
+
+            Divider(text="Music Studio"),
+            Switch(
+                key="music_enabled",
+                text="Музыкальный модуль",
+                default=False,
+                subtext="Сам плеер и фоновое воспроизведение пока не подключены.",
+                icon="msg_music",
+            ),
+            Input(
+                key="music_source_url",
+                text="Ссылка на трек или плейлист",
+                default="",
+                subtext="Будут поддерживаться только источники, совместимые с Android-плеером.",
+                icon="msg_link",
+            ),
+            Switch(
+                key="music_loop",
+                text="Повторять трек",
+                default=False,
+                icon="msg_repeat",
+            ),
+
+            Divider(),
+            Text(
+                text="ExteraFX 0.1.0",
+                subtext="Настройки сохраняются локально. Реальные эффекты будут включаться постепенно.",
+                icon="msg_info",
+            ),
+        ]
+
+    def on_plugin_unload(self):
+        self.logger.info("ExteraFX unloaded")
