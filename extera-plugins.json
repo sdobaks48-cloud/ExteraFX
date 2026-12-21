@@ -6,19 +6,14 @@
     {
       "id": "exterafx",
       "name": "ExteraFX",
-      "version": "0.1.0",
+      "version": "0.3.0",
       "file": "exterafx.plugin",
-      "sha256": "56cca3ae3dc6639b3ed717a2f77db6f4a1274b5f5b5dcf5f9a3c21def2aeead6",
-      "size": 5797,
-      "description": "Настройки визуальных эффектов, анимаций, звуков и музыки. Ранняя версия: панель настроек без подключённых эффектов и воспроизведения.",
+      "description": "Animated Canvas effects and 150 visual profiles",
       "author": "sdobaks48-cloud",
       "icon": "exteraPlugins/1",
       "app_version": ">=12.5.1",
       "sdk_version": ">=1.4.4.3",
-      "category": [
-        "appearance",
-        "media"
-      ]
+      "category": ["appearance", "media"]
     }
   ]
 }
