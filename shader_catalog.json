@@ -1,0 +1,2000 @@
+{
+  "schema": 1,
+  "project": "ExteraFX",
+  "version": "0.2.0",
+  "total_profiles": 150,
+  "categories": [
+    {
+      "name": "Neon & Glow",
+      "count": 15
+    },
+    {
+      "name": "RGB & Cyberpunk",
+      "count": 15
+    },
+    {
+      "name": "Blur & Glass",
+      "count": 15
+    },
+    {
+      "name": "Color Grading",
+      "count": 20
+    },
+    {
+      "name": "Anime & Cinematic",
+      "count": 15
+    },
+    {
+      "name": "Galaxy & Space",
+      "count": 15
+    },
+    {
+      "name": "Retro & VHS",
+      "count": 15
+    },
+    {
+      "name": "Light & Bloom",
+      "count": 15
+    },
+    {
+      "name": "Dark & Horror",
+      "count": 10
+    },
+    {
+      "name": "Experimental",
+      "count": 15
+    }
+  ],
+  "profiles": [
+    {
+      "id": "neon",
+      "name": "Neon",
+      "category": "Neon & Glow",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "pulse",
+      "name": "Pulse",
+      "category": "Neon & Glow",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "laser",
+      "name": "Laser",
+      "category": "Neon & Glow",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "electric",
+      "name": "Electric",
+      "category": "Neon & Glow",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "halo",
+      "name": "Halo",
+      "category": "Neon & Glow",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "edge-glow",
+      "name": "Edge Glow",
+      "category": "Neon & Glow",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "aurora-glow",
+      "name": "Aurora Glow",
+      "category": "Neon & Glow",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "soft-neon",
+      "name": "Soft Neon",
+      "category": "Neon & Glow",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "hard-neon",
+      "name": "Hard Neon",
+      "category": "Neon & Glow",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "plasma",
+      "name": "Plasma",
+      "category": "Neon & Glow",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "cyber-glow",
+      "name": "Cyber Glow",
+      "category": "Neon & Glow",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "prism-glow",
+      "name": "Prism Glow",
+      "category": "Neon & Glow",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "tube-light",
+      "name": "Tube Light",
+      "category": "Neon & Glow",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "sign-glow",
+      "name": "Sign Glow",
+      "category": "Neon & Glow",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "radiant",
+      "name": "Radiant",
+      "category": "Neon & Glow",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "rgb-split",
+      "name": "RGB Split",
+      "category": "RGB & Cyberpunk",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "chromatic",
+      "name": "Chromatic",
+      "category": "RGB & Cyberpunk",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "cyber-grid",
+      "name": "Cyber Grid",
+      "category": "RGB & Cyberpunk",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "glitch-rgb",
+      "name": "Glitch RGB",
+      "category": "RGB & Cyberpunk",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "scanline-rgb",
+      "name": "Scanline RGB",
+      "category": "RGB & Cyberpunk",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "holo-shift",
+      "name": "Holo Shift",
+      "category": "RGB & Cyberpunk",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "digital-rain",
+      "name": "Digital Rain",
+      "category": "RGB & Cyberpunk",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "matrix",
+      "name": "Matrix",
+      "category": "RGB & Cyberpunk",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "synthwave",
+      "name": "Synthwave",
+      "category": "RGB & Cyberpunk",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "retrowave",
+      "name": "Retrowave",
+      "category": "RGB & Cyberpunk",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "cyber-blue",
+      "name": "Cyber Blue",
+      "category": "RGB & Cyberpunk",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "cyber-pink",
+      "name": "Cyber Pink",
+      "category": "RGB & Cyberpunk",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "triad",
+      "name": "Triad",
+      "category": "RGB & Cyberpunk",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "pixel-shift",
+      "name": "Pixel Shift",
+      "category": "RGB & Cyberpunk",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "signal-noise",
+      "name": "Signal Noise",
+      "category": "RGB & Cyberpunk",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "frosted-glass",
+      "name": "Frosted Glass",
+      "category": "Blur & Glass",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "crystal",
+      "name": "Crystal",
+      "category": "Blur & Glass",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "soft-focus",
+      "name": "Soft Focus",
+      "category": "Blur & Glass",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "dream-blur",
+      "name": "Dream Blur",
+      "category": "Blur & Glass",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "motion-blur",
+      "name": "Motion Blur",
+      "category": "Blur & Glass",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "bokeh",
+      "name": "Bokeh",
+      "category": "Blur & Glass",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "depth-blur",
+      "name": "Depth Blur",
+      "category": "Blur & Glass",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "glass-edge",
+      "name": "Glass Edge",
+      "category": "Blur & Glass",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "liquid-glass",
+      "name": "Liquid Glass",
+      "category": "Blur & Glass",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "milky-glass",
+      "name": "Milky Glass",
+      "category": "Blur & Glass",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "lens-blur",
+      "name": "Lens Blur",
+      "category": "Blur & Glass",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "radial-blur",
+      "name": "Radial Blur",
+      "category": "Blur & Glass",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "tilt-shift",
+      "name": "Tilt Shift",
+      "category": "Blur & Glass",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "frost",
+      "name": "Frost",
+      "category": "Blur & Glass",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "prism-glass",
+      "name": "Prism Glass",
+      "category": "Blur & Glass",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "arctic",
+      "name": "Arctic",
+      "category": "Color Grading",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "warm-film",
+      "name": "Warm Film",
+      "category": "Color Grading",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "teal-orange",
+      "name": "Teal Orange",
+      "category": "Color Grading",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "pastel",
+      "name": "Pastel",
+      "category": "Color Grading",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "muted",
+      "name": "Muted",
+      "category": "Color Grading",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "vivid",
+      "name": "Vivid",
+      "category": "Color Grading",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "matte",
+      "name": "Matte",
+      "category": "Color Grading",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "golden-hour",
+      "name": "Golden Hour",
+      "category": "Color Grading",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "moonlight",
+      "name": "Moonlight",
+      "category": "Color Grading",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "rose-tint",
+      "name": "Rose Tint",
+      "category": "Color Grading",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "cyanotype",
+      "name": "Cyanotype",
+      "category": "Color Grading",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "amber",
+      "name": "Amber",
+      "category": "Color Grading",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "violet",
+      "name": "Violet",
+      "category": "Color Grading",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "emerald",
+      "name": "Emerald",
+      "category": "Color Grading",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "desaturated",
+      "name": "Desaturated",
+      "category": "Color Grading",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "high-contrast",
+      "name": "High Contrast",
+      "category": "Color Grading",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "low-contrast",
+      "name": "Low Contrast",
+      "category": "Color Grading",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "noir",
+      "name": "Noir",
+      "category": "Color Grading",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "silver-screen",
+      "name": "Silver Screen",
+      "category": "Color Grading",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "sunset",
+      "name": "Sunset",
+      "category": "Color Grading",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "anime-bloom",
+      "name": "Anime Bloom",
+      "category": "Anime & Cinematic",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "manga-ink",
+      "name": "Manga Ink",
+      "category": "Anime & Cinematic",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "cel-shade",
+      "name": "Cel Shade",
+      "category": "Anime & Cinematic",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "dream-scene",
+      "name": "Dream Scene",
+      "category": "Anime & Cinematic",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "cinema-35mm",
+      "name": "Cinema 35mm",
+      "category": "Anime & Cinematic",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "cinematic-teal",
+      "name": "Cinematic Teal",
+      "category": "Anime & Cinematic",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "soft-anime",
+      "name": "Soft Anime",
+      "category": "Anime & Cinematic",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "drama",
+      "name": "Drama",
+      "category": "Anime & Cinematic",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "film-grain",
+      "name": "Film Grain",
+      "category": "Anime & Cinematic",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "vintage-cinema",
+      "name": "Vintage Cinema",
+      "category": "Anime & Cinematic",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "anime-pastel",
+      "name": "Anime Pastel",
+      "category": "Anime & Cinematic",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "epic-scene",
+      "name": "Epic Scene",
+      "category": "Anime & Cinematic",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "studio-light",
+      "name": "Studio Light",
+      "category": "Anime & Cinematic",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "storybook",
+      "name": "Storybook",
+      "category": "Anime & Cinematic",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "cine-glow",
+      "name": "Cine Glow",
+      "category": "Anime & Cinematic",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "nebula",
+      "name": "Nebula",
+      "category": "Galaxy & Space",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "deep-space",
+      "name": "Deep Space",
+      "category": "Galaxy & Space",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "starfield",
+      "name": "Starfield",
+      "category": "Galaxy & Space",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "cosmic-dust",
+      "name": "Cosmic Dust",
+      "category": "Galaxy & Space",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "supernova",
+      "name": "Supernova",
+      "category": "Galaxy & Space",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "black-hole",
+      "name": "Black Hole",
+      "category": "Galaxy & Space",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "category": "Galaxy & Space",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "galaxy-core",
+      "name": "Galaxy Core",
+      "category": "Galaxy & Space",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "moon-dust",
+      "name": "Moon Dust",
+      "category": "Galaxy & Space",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "solar-flare",
+      "name": "Solar Flare",
+      "category": "Galaxy & Space",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "meteor",
+      "name": "Meteor",
+      "category": "Galaxy & Space",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "interstellar",
+      "name": "Interstellar",
+      "category": "Galaxy & Space",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "blue-nebula",
+      "name": "Blue Nebula",
+      "category": "Galaxy & Space",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "purple-nebula",
+      "name": "Purple Nebula",
+      "category": "Galaxy & Space",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "cosmic-wave",
+      "name": "Cosmic Wave",
+      "category": "Galaxy & Space",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "vhs",
+      "name": "VHS",
+      "category": "Retro & VHS",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "crt",
+      "name": "CRT",
+      "category": "Retro & VHS",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "vhs-tracking",
+      "name": "VHS Tracking",
+      "category": "Retro & VHS",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "tape-noise",
+      "name": "Tape Noise",
+      "category": "Retro & VHS",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "retro-80s",
+      "name": "Retro 80s",
+      "category": "Retro & VHS",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "retro-90s",
+      "name": "Retro 90s",
+      "category": "Retro & VHS",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "old-monitor",
+      "name": "Old Monitor",
+      "category": "Retro & VHS",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "analog-film",
+      "name": "Analog Film",
+      "category": "Retro & VHS",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "polaroid",
+      "name": "Polaroid",
+      "category": "Retro & VHS",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "sepia",
+      "name": "Sepia",
+      "category": "Retro & VHS",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "8mm",
+      "name": "8mm",
+      "category": "Retro & VHS",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "16mm",
+      "name": "16mm",
+      "category": "Retro & VHS",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "old-tv",
+      "name": "Old TV",
+      "category": "Retro & VHS",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "retro-pixel",
+      "name": "Retro Pixel",
+      "category": "Retro & VHS",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "tape-glow",
+      "name": "Tape Glow",
+      "category": "Retro & VHS",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "soft-bloom",
+      "name": "Soft Bloom",
+      "category": "Light & Bloom",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "lens-flare",
+      "name": "Lens Flare",
+      "category": "Light & Bloom",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "sun-rays",
+      "name": "Sun Rays",
+      "category": "Light & Bloom",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "light-leak",
+      "name": "Light Leak",
+      "category": "Light & Bloom",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "dream-light",
+      "name": "Dream Light",
+      "category": "Light & Bloom",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "volumetric",
+      "name": "Volumetric",
+      "category": "Light & Bloom",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "glow-mist",
+      "name": "Glow Mist",
+      "category": "Light & Bloom",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "prismatic-light",
+      "name": "Prismatic Light",
+      "category": "Light & Bloom",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "backlight",
+      "name": "Backlight",
+      "category": "Light & Bloom",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "light-streaks",
+      "name": "Light Streaks",
+      "category": "Light & Bloom",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "sparkle",
+      "name": "Sparkle",
+      "category": "Light & Bloom",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "radiance",
+      "name": "Radiance",
+      "category": "Light & Bloom",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "diffusion",
+      "name": "Diffusion",
+      "category": "Light & Bloom",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "candlelight",
+      "name": "Candlelight",
+      "category": "Light & Bloom",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "soft-flash",
+      "name": "Soft Flash",
+      "category": "Light & Bloom",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "darkroom",
+      "name": "Darkroom",
+      "category": "Dark & Horror",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "crimson-night",
+      "name": "Crimson Night",
+      "category": "Dark & Horror",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "cold-shadow",
+      "name": "Cold Shadow",
+      "category": "Dark & Horror",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "noir-horror",
+      "name": "Noir Horror",
+      "category": "Dark & Horror",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "desaturated-night",
+      "name": "Desaturated Night",
+      "category": "Dark & Horror",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "eclipse",
+      "name": "Eclipse",
+      "category": "Dark & Horror",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "shadow-bloom",
+      "name": "Shadow Bloom",
+      "category": "Dark & Horror",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "gothic",
+      "name": "Gothic",
+      "category": "Dark & Horror",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "midnight",
+      "name": "Midnight",
+      "category": "Dark & Horror",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "phantom",
+      "name": "Phantom",
+      "category": "Dark & Horror",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "liquid-color",
+      "name": "Liquid Color",
+      "category": "Experimental",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "duotone",
+      "name": "Duotone",
+      "category": "Experimental",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "thermal",
+      "name": "Thermal",
+      "category": "Experimental",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "infrared",
+      "name": "Infrared",
+      "category": "Experimental",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "x-ray-tone",
+      "name": "X-Ray Tone",
+      "category": "Experimental",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "contour",
+      "name": "Contour",
+      "category": "Experimental",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "posterize",
+      "name": "Posterize",
+      "category": "Experimental",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "halftone",
+      "name": "Halftone",
+      "category": "Experimental",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "kaleidoscope",
+      "name": "Kaleidoscope",
+      "category": "Experimental",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "wave-warp",
+      "name": "Wave Warp",
+      "category": "Experimental",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "mirror",
+      "name": "Mirror",
+      "category": "Experimental",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "edge-map",
+      "name": "Edge Map",
+      "category": "Experimental",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "solarize",
+      "name": "Solarize",
+      "category": "Experimental",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "negative",
+      "name": "Negative",
+      "category": "Experimental",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    },
+    {
+      "id": "quantum",
+      "name": "Quantum",
+      "category": "Experimental",
+      "parameters": {
+        "intensity": 0.75,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "blur": 0.0
+      },
+      "status": "profile-only",
+      "note": "Shader profile metadata. Rendering requires a compatible graphics backend."
+    }
+  ]
+}
