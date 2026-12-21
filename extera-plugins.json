@@ -8,6 +8,8 @@
       "name": "ExteraFX",
       "version": "0.3.0",
       "file": "exterafx.plugin",
+      "sha256": "53665243e62731b4b3467218596b39c1faf66594963d62284177228fc3d087fe",
+      "size": 10770,
       "description": "Animated Canvas effects and 150 visual profiles",
       "author": "sdobaks48-cloud",
       "icon": "exteraPlugins/1",
